@@ -38,7 +38,7 @@
     "devDependencies": {
         "@types/debug": "^4.1.12",
         "@types/jsonwebtoken": "^8.5.0",
-        "@types/node": "^20.16.1",
+        "@types/node": "^20.17.50",
         "@types/restify": "8.5.12",
         "@typescript-eslint/eslint-plugin": "^6.21.0",
         "@typescript-eslint/parser": "^6.21.0",
@@ -50,6 +50,6 @@
         "prettier": "^3.5.3",
         "rimraf": "^5.0.10",
         "ts-node": "^10.9.2",
-        "typescript": "~5.5.4"
+        "typescript": "~5.8.3"
     }
 }
