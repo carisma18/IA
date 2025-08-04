@@ -29,7 +29,7 @@
         "restify": "~11.1.0"
     },
     "devDependencies": {
-        "@types/node": "^20.16.1",
+        "@types/node": "^20.19.9",
         "@types/isomorphic-fetch": "^0.0.39",
         "@types/jsonwebtoken": "^8.5.4",
         "@types/restify": "8.5.12",
@@ -37,10 +37,10 @@
         "@typescript-eslint/parser": "^6.21.0",
         "eslint": "^8.57.1",
         "nodemon": "~3.0.1",
-        "prettier": "^3.5.3",
+        "prettier": "^3.6.2",
         "rimraf": "^5.0.10",
         "ts-node": "^10.9.2",
-        "tsc-watch": "^6.2.1",
-        "typescript": "~5.5.4"
+        "tsc-watch": "^6.3.1",
+        "typescript": "~5.9.2"
     }
 }
