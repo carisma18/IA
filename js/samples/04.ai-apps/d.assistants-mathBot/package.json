@@ -20,11 +20,11 @@
     },
     "dependencies": {
         "@microsoft/teams-ai": "~1.7.4",
-        "axios": "^1.8.4",
+        "axios": "^1.11.0",
         "botbuilder": "^4.23.2",
-        "dotenv": "^16.4.5",
+        "dotenv": "^16.6.1",
         "jsonwebtoken": "^9.0.2",
-        "openai": "4.77.4",
+        "openai": "4.104.0",
         "replace": "~1.2.0",
         "restify": "~11.1.0"
     },
