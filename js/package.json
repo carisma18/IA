@@ -20,15 +20,15 @@
         "test:nyc:report": "npx rimraf coverage && yarn test:mocha && nyc report"
     },
     "dependencies": {
-        "botbuilder": "^4.23.2",
-        "openai": "4.77.4"
+        "botbuilder": "^4.23.3",
+        "openai": "4.104.0"
     },
     "devDependencies": {
         "@azure/logger": "^1.1.4",
         "@azure/ms-rest-js": "2.7.0",
         "@microsoft/api-extractor": "^7.52.2",
         "@standardlabs/is-private": "^1.0.1",
-        "@types/jsonwebtoken": "9.0.4",
+        "@types/jsonwebtoken": "9.0.10",
         "@types/lodash": "^4.17.16",
         "@types/mocha": "^10.0.9",
         "@types/node": "^20.16.1",
